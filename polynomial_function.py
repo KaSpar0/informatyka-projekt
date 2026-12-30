@@ -4,7 +4,7 @@ from matplotlib.axes import Axes
 
 
 def polynomial_function(factors: list, ax: Axes):
-    x = np.linspace(0, 10, 100)
+    x = np.linspace(-10, 10, 100)
     graph = 0
     label = ''
     for i in range(len(factors)):
